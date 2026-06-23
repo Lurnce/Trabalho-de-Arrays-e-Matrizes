@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Aula de Arrays e Matrizes</h1>
+    </header>
+
+    <main>
+        <section id="secao-array">
+            <h2>O que é um Array?</h2>
+            <p>Um array (muitas vezes chamado de vetor) é uma estrutura de dados unidimensional. Ele armazena uma sequência de itens em uma ordem específica.</p>
+
+            <p>Digite um número de 0 a 8 para buscar no Array:</p>
+            <input type="number" id="input-posicao" min="0" max="8" value="0">
+            <button onclick="buscarNoArray()">Buscar Item</button>
+            <p id="resultado-dinamico"></p>
+        </section>
+
+        <section id="secao-matriz">
+            <h2>O que é uma Matriz?</h2>
+            <p>A matriz é considerada um array multidimensional (geralmente bidimensional), semelhante a uma planilha ou tabela de Excel, contendo linhas e colunas.</p>
+                
+            <table class="grade-matriz">
+                <tr>
+                    <td id="celula-0-0">Posição [0][0]</td>
+                    <td id="celula-0-1">Posição [0][1]</td>
+                </tr>
+                <tr>
+                    <td id="celula-1-0">Posição [1][0]</td>
+                    <td id="celula-1-1">Posição [1][1]</td>
+                </tr>
+            </table>   
+
+            <br>
+            <button onclick="mostrarItemMatriz(0, 1)">Ver item [0][1]</button>
+            <button onclick="mostrarItemMatriz(1, 0)">Ver item [1][0]</button>
+
+            <p id="resultado-matriz" style="font-weight: bold; color: #e67e22; margin-top: 10px;"></p>
+        </section> </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
