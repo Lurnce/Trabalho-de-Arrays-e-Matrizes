@@ -1,4 +1,4 @@
-let minhasfrutas = ["Maça", "Banana", "Melancia", "Manga", "Laranja", "Abacaxi", "Kiwi", "Ameixa", "Cereja"];
+let minhasfrutas = ["Maça", "Banana", "Melancia", "Manga", "Laranja", "Abacaxi", "Kiwi", "Ameixa", "Cereja", "Melão", "Abacate", "Ameixa", "Pitaya", "Jaca", "Jabuticaba", "Mexirica", "Bergamota", "Pera", "Tangerina", "Uva", "Carambola"];
 
 function mostrarItemArray() {
     let paraResultado = document.getElementById("resultado-array");
@@ -36,4 +36,10 @@ function buscarNoArray() {
     } else {
         resultado.innerText = "Posição inválida! Escolha um número entre 0 e 8.";
     }
+}
+
+function gerarListaInterativa () {
+    let container = document.getElementById("lista-frutas");
+    container.innerHTML = "";
+    minhasfrutas.forEach(());
 }
